@@ -22,3 +22,13 @@ clones
 manifests
 .DS_Store
 **/.DS_Store
+
+# Public user guides and README demo
+!/docs/
+/docs/*
+!/docs/SETUP.md
+!/docs/CORPUS.md
+!/docs/DEVELOPMENT.md
+!/docs/assets/
+/docs/assets/*
+!/docs/assets/quickstart.gif
