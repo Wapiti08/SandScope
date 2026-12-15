@@ -1,5 +1,9 @@
 # SandScope
 
+![Rust](https://img.shields.io/badge/Rust-1.93%2B-orange.svg)
+[![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+![Platforms](https://img.shields.io/badge/platforms-Linux%20%7C%20macOS%20%7C%20Windows-gold.svg)
+
 This work has been accepted at **Conference on Software Supply Chain Offensive Research and Ecosystem Defenses (SCORED '26)**. Please check the paper at [SandScope: A Behavioral Audit Layer for MCP Tools in LLM Agent Supply Chains](https://arxiv.org/pdf/2601.01241).
 
 A dynamic security analysis framework for MCP tools and servers, combining WASM/WASI sandboxed execution, native MCP protocol monitoring, and source-to-sink data-flow detection.
